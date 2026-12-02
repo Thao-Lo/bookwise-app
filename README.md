@@ -1,7 +1,7 @@
 # Booking Management System
 
 ## Live Demo
-https://www.zavism.com
+https://www.zavism.com (Expired April 2026)
 
 -**Test User**: Login with account
   - UsernameOrEmail: Test
